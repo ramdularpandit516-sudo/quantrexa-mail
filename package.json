@@ -1,0 +1,19 @@
+{
+  "name": "quantrexa-mail",
+  "version": "1.0.0",
+  "description": "Production-ready transactional email service (OTP, reset, welcome, invoice) — free tier (Brevo), queue + retry + anti-spam",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "loadtest": "node scripts/loadtest.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.13"
+  }
+}
